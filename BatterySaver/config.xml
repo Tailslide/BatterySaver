@@ -12,7 +12,9 @@
       </switchToBattery>
       <switchToAc>
         <action type="ControlService" serviceName="VeeamEndpointBackupSvc" action="Start" description="Start Veeam" batteryPercentMin="0" batteryPercentMax="100" />
-        <action type="StartProcess" processName="startAcApps.bat" workingDirectory="c:\batchfiles" arguments="" allowMultiple="False" description="Start AC Apps" batteryPercentMin="0" batteryPercentMax="100" />
+        <!-- Example: run your own script on AC power. Keep it in a folder that only administrators can change (see README.md).
+        <action type="StartProcess" processName="startAcApps.bat" workingDirectory="C:\Program Files\BatterySaver\Scripts" arguments="" allowMultiple="False" description="Start AC Apps" batteryPercentMin="0" batteryPercentMax="100" />
+        -->
       </switchToAc>
       <batteryPercentIncreased />
       <batteryPercentDecreased />
